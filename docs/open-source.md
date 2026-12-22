@@ -59,27 +59,32 @@ and adapt freely with attribution, derivatives must stay open.
 
 ### Hardware Design Files
 
-Open hardware design files (schematics, PCB layouts, BOMs) are released under
-**CC BY-SA 4.0** — you can use, modify, and sell derivatives with attribution,
-under the same license.
+Boards, cases, mounts and stems (schematics, PCB layouts, BOMs and CAD files)
+are released under **CERN-OHL-S 2.0**, the strongly reciprocal CERN Open
+Hardware Licence. You can build, modify and sell the hardware. If you share or
+sell a modified version, you must publish its design files under the same
+licence. The licence also covers patents.
 
-### 3D Models & Laser Cut Files
+### Charm Designs
 
-Hyphi product designs are available in two tracks:
+Charm designs, the small printed or light-up designs for wearables, are
+released under **CC BY-SA 4.0**. You can use, modify and sell them with
+attribution, under the same license.
 
-- **Branded files** — proprietary, distributed through official Hyphi channels only.
-  These include Hyphi trademarks and may not be redistributed or used commercially.
-- **Open files** — unbranded community versions released under **CC BY-SA 4.0**,
-  free to build, modify, and share. Trademarks and branding are removed.
+### Generator Scripts
 
-Some files (particularly GlowForge laser cut files) are released under
-**CC BY-NC-SA 4.0** during early product development. These will be relicensed
-to CC BY-SA as the product line matures.
+The scripts that generate Hyphi designs are released under the **MIT License**.
 
-### Product Images & Marketing Assets
+### Guides, Documentation & Photos
 
-Product photography and promotional renders are licensed **CC BY-NC-SA 4.0**.
-You may share and adapt them with attribution for non-commercial purposes.
+Build guides, documentation, product photography and renders are released
+under **CC BY-SA 4.0**.
+
+### No Non-Commercial Licenses
+
+Hyphi does not publish designs under non-commercial (NC) or no-derivatives (ND)
+licenses. Those do not meet the Open Source Hardware Definition. Published files
+keep the Hyphi name and logo as trademarks (see below).
 
 ---
 
@@ -105,10 +110,10 @@ articles, or compatibility claims (e.g. "works with Hyphi devices").
 | OWLS protocol spec             | CC BY-SA 4.0                            |
 | OWLS reference implementations | MIT *(coming soon)*                     |
 | Hyphi Hub source code          | MIT                                     |
-| Hardware design files          | CC BY-SA 4.0                            |
-| 3D models (open/unbranded)     | CC BY-SA 4.0                            |
-| 3D models (branded)            | Proprietary                             |
-| GlowForge files (early access) | CC BY-NC-SA 4.0                         |
-| Product images & renders       | CC BY-NC-SA 4.0                         |
+| Boards, cases, mounts, stems   | CERN-OHL-S 2.0                          |
+| Charm designs                  | CC BY-SA 4.0                            |
+| Generator scripts              | MIT                                     |
+| Guides & documentation         | CC BY-SA 4.0                            |
+| Product photos & renders       | CC BY-SA 4.0                            |
 | Hyphi name                     | Reserved trademark                      |
 | Hyphi logo                     | Reserved trademark                      |
