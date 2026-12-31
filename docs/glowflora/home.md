@@ -22,11 +22,18 @@ We're still working on the Planter, so these lists can change. Full documentatio
 
 </div>
 
-## Parts you buy
+## Circuit board
 
 <div class="parts-list">
 
 - **Hyphi Planter board** Our own board, with the controller and 12 LEDs on it. Its parts are on the [BOM page](./bom).
+
+</div>
+
+## Off-the-shelf parts
+
+<div class="parts-list">
+
 - **WS2812B LED boards, 8** The lights in the flowers.
 - **18650 battery cell** With nickel tabs spot-welded on.
 - **Battery protection board** Goes between the cell and the main board.

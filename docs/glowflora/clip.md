@@ -19,7 +19,7 @@ The Hyphi Stem is a small glowing lily on a bendable stem. It runs on a coin cel
 
 </div>
 
-## Parts you buy
+## Off-the-shelf parts
 
 <div class="parts-list">
 
