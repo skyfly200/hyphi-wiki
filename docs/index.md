@@ -8,8 +8,8 @@ hero:
   # One <span> for each line. The first is styled larger, see .tagline in styles/index.scss
   tagline: >-
     <span>Learn to set up your Hyphi lights.</span>
-    <span>Build your own.</span>
-    <span>Fix one that stops working.</span>
+    <span>Repair your lights.</span>
+    <span>Build your own, or build on ours.</span>
     <span>Get to know the Hyphi Hub app.</span>
     <span>Read the OWLS spec.</span>
   image:
