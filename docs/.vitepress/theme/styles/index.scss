@@ -164,6 +164,35 @@ html { color-scheme: dark; }
   background: rgba(123, 92, 250, 0.04);
 }
 
+// Parts lists on the product pages. Each part is a normal list item, so a link can go at the end of one.
+.vp-doc .parts-list {
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  li {
+    margin: 0;
+    padding: .6rem 0;
+    border-bottom: 1px solid rgba(42, 42, 58, 0.6);
+    font-size: .92rem;
+    line-height: 1.5;
+    color: var(--vp-c-text-2);
+  }
+
+  li:last-child {
+    border-bottom: 0;
+  }
+
+  strong {
+    display: block;
+    font-weight: 500;
+    font-size: 1rem;
+    color: var(--vp-c-text-1);
+  }
+}
+
 // Custom containers
 .custom-block.tip {
   border-color: var(--hyphi-violet);
