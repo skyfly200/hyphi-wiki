@@ -240,6 +240,7 @@ html { color-scheme: dark; }
   font-family: 'DM Sans', sans-serif !important;
   font-size: 1rem !important;
   color: var(--hyphi-sub) !important;
+  white-space: normal !important; // the theme's pre-wrap turns the gaps between spans into blank lines
 
   span {
     display: block;
