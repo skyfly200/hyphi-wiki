@@ -1,8 +1,6 @@
 # Product Package Format (.hpkg)
 
-A `.hpkg` file is a **standard ZIP archive** (rename to `.zip` to open with any
-archive tool) that bundles everything needed to render, animate, and simulate a
-Hyphi product in one fast download.
+A `.hpkg` file is a ZIP file with everything the 3D viewer needs to show a Hyphi light. Rename it to `.zip` to look inside.
 
 ```
 glow-flora.hpkg
@@ -32,7 +30,7 @@ glow-flora.hpkg
 | Property | Detail |
 |---|---|
 | Format | Standard ZIP (DEFLATE compression, no password) |
-| Extension | `.hpkg` — rename to `.zip` for manual inspection |
+| Extension | `.hpkg`, rename to `.zip` for manual inspection |
 | Compatibility | Every OS, browser (`JSZip`), Python (`zipfile`), Node (`adm-zip`) |
 | Streaming | HTTP range requests allow lazy-loading individual files |
 | Signing | Future: detached Ed25519 signature in `manifest.json` |
@@ -87,14 +85,14 @@ Each part is a separate GLB file with **Draco compression** applied.
 | Format | Binary glTF 2.0 (`.glb`) |
 | Compression | Draco geometry compression (level 7 recommended) |
 | UV channels | UV1 = diffuse/normal/roughness maps, UV2 = lightmap |
-| Materials | Stripped — materials are applied at runtime from `assembly.json` |
+| Materials | Stripped, because materials are applied at runtime from `assembly.json` |
 | Origin | Each model's origin should be at the part's **pivot point** |
 | Scale | Metres (1 Blender unit = 1 metre) |
 
 ### Why strip materials from GLBs?
 
 Runtime material application lets the viewer swap colours, finishes, and custom
-textures without re-downloading the geometry — enabling the live customisation
+textures without re-downloading the geometry. That enables the live customisation
 feature. The canonical material definitions live in `assembly.json`.
 
 ---
@@ -116,13 +114,13 @@ All textures are **WebP** for smallest file size.
 Lightmaps encode pre-baked **ambient occlusion** (and optionally indirect bounce)
 into the UV2 channel. Two workflows are supported:
 
-#### Option A — Blender (offline, highest quality)
+#### Option A: Blender (offline, highest quality)
 1. Assign UV2 to the mesh (see step-by-step guide)
 2. Bake **AO** (and optionally **Combined** with indirect) in Cycles
 3. Export the bake result as a 512×512 or 1024×1024 WebP
 4. Include in the `.hpkg` as `lightmaps/{part}-ao.webp`
 
-#### Option B — Browser baking (no Blender needed)
+#### Option B: Browser baking (no Blender needed)
 The `LightmapBaker` module (`js/viewer/LightmapBaker.js`) bakes AO entirely in
 the browser using progressive hemisphere ray sampling:
 

@@ -6,7 +6,7 @@
 
 Bill of materials for Hyphi Planter V1.0 PCB (Prototype V2). All SMT components are sourced from LCSC and assembled by JLCPCB.
 
-## Hyphi Planter V1.0 — Full BOM {#glowflora-home-v1-0-—-full-bom}
+## Hyphi Planter V1.0 Full BOM {#glowflora-home-v1-0-—-full-bom}
 
 | No. | Qty | Ref(s) | Part | Value | LCSC |
 |-----|-----|--------|------|-------|------|
@@ -32,8 +32,8 @@ Bill of materials for Hyphi Planter V1.0 PCB (Prototype V2). All SMT components 
 
 ## Notes
 
-- **R1a / R1b, R2a / R2b, R3a / R3b** — resistor pairs for the MT9700-N current limit tiers. See [Current Limit Config](../diy/current-limit) for values and jumper configuration.
-- **J1A–J3C + BYPASS** — open solder jumpers that select the active current limit tier. See [Current Limit Config](../diy/current-limit).
-- **DCBOOST** — DC boost converter for LED rail. Specific part TBD on schematic.
-- **HOLE1–3** — M3 mounting holes, not populated.
-- **Battery** — 18650 cell with spot-welded nickel tabs soldered directly to the board. No holder used.
+- **R1a / R1b, R2a / R2b, R3a / R3b:** resistor pairs for the MT9700-N current limit tiers. See [Current Limit Config](../diy/current-limit) for values and jumper configuration.
+- **J1A–J3C + BYPASS:** open solder jumpers that select the active current limit tier. See [Current Limit Config](../diy/current-limit).
+- **DCBOOST:** DC boost converter for LED rail. Specific part TBD on schematic.
+- **HOLE1–3:** M3 mounting holes, not populated.
+- **Battery:** 18650 cell with spot-welded nickel tabs soldered directly to the board. No holder used.

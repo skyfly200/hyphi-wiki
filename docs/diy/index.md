@@ -4,15 +4,11 @@
 
 *Names on this page: Hyphi Stem (was GlowFlora Clip), Hyphi Planter (was GlowFlora Home).*
 
-Step-by-step guides for assembling Hyphi hardware. Hyphi boards come pre-assembled — these guides cover wiring your LEDs, connecting power, and getting everything running.
+How to put a Hyphi light together. The small parts are already soldered onto the board, so you wire up the LEDs and the battery and switch it on.
 
 ## Before You Start
 
-These guides assume basic electronics comfort — if you've soldered wires or connectors before, you're set. If not, read [Soldering Tips](./soldering) first.
-
-::: tip Pre-assembled boards
-Hyphi PCBs ship with all surface-mount components already soldered. Your job is wiring: LEDs, battery, connectors, and enclosure.
-:::
+If you've soldered a wire before, you're ready. If not, read [Soldering Tips](./soldering) first.
 
 ## Guides
 
@@ -27,7 +23,7 @@ Hyphi PCBs ship with all surface-mount components already soldered. Your job is 
 ## What You'll Need
 
 - Soldering iron with fine tip (temperature-controlled)
-- Solder — 63/37 or 60/40, 0.5mm diameter
+- Solder, 63/37 or 60/40, 0.5mm diameter
 - Flux pen
 - Tweezers (ESD-safe)
 - Multimeter

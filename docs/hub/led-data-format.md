@@ -1,7 +1,6 @@
 # LED Data Format (led-data-v1)
 
-The Hyphi LED data format is an open JSON specification that describes the physical
-layout of every addressable LED on a Hyphi product.  The same file is consumed by:
+This file says where every LED sits on a Hyphi light. It's plain JSON, and anyone can use it. These all read the same file:
 
 - The **product viewer** on hyphi.art (3D LED visualisation)
 - **Hyphi Hub** (pattern editor, real-time animation preview)
@@ -19,7 +18,7 @@ Schema file: [`data/schema/led-data-v1.json`](https://github.com/skyfly200/hyphi
 |---|---|
 | Origin | Physical centre of the product's **base** (bottom face) |
 | Up axis | **+Y** (Three.js / glTF convention) |
-| Units | **Metres** (default) — configurable via `coordinateSpace.units` |
+| Units | **Metres** (default), configurable via `coordinateSpace.units` |
 | Handedness | Right-handed |
 
 ---
@@ -91,7 +90,7 @@ One entry per physical LED, ordered by global ID (0-based, across all strips).
 |---|---|---|---|
 | `id` | integer | ✓ | Global LED index (unique, 0-based, across all strips) |
 | `stripId` | integer | ✓ | Which strip this LED belongs to (matches `strips[].id`) |
-| `indexInStrip` | integer | ✓ | 0-based position within the strip — **this is the firmware pixel index** |
+| `indexInStrip` | integer | ✓ | 0-based position within the strip. **This is the firmware pixel index** |
 | `position` | `[x, y, z]` | ✓ | World-space position in the product's coordinate system |
 | `normal` | `[nx, ny, nz]` | ✓ | Unit vector indicating the LED's emission direction |
 | `defaultBrightness` | number | | 0–1, default full-power brightness |
@@ -99,7 +98,7 @@ One entry per physical LED, ordered by global ID (0-based, across all strips).
 | `group` | string | | Which physical assembly this LED belongs to (e.g. `"petal-0"`) |
 | `tags` | `string[]` | | Arbitrary tags for animation selection (e.g. `["ring-a", "petal"]`) |
 
-### Example — single LED entry
+### Example: single LED entry
 
 ```json
 {
@@ -159,10 +158,10 @@ In the OWLS protocol, `stripId` and `indexInStrip` together form the canonical L
 
 Hyphi Hub loads `leds.json` automatically from the product package (`.hpkg`).
 The 3D position data powers:
-- **Spatial patterns** — gradients, ripples, and emitter-based effects that are
+- **Spatial patterns:** gradients, ripples, and emitter-based effects that are
   physically accurate to your layout
-- **Pattern preview** — rendered in the same Three.js viewer as the product page
-- **Export** — Hub can output WLED JSON, FastLED arrays, or raw OWLS frames
+- **Pattern preview:** rendered in the same Three.js viewer as the product page
+- **Export:** Hub can output WLED JSON, FastLED arrays, or raw OWLS frames
   using the strip/index mapping
 
 ---

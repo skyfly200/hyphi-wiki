@@ -99,7 +99,7 @@ uint8, 0–100%. Derived from cell voltage using a **sigmoid (logistic) function
 percent = 100 / (1 + e^(-14 × (v - 3.7)))
 ```
 
-This gives a more linear perceived charge curve than a simple linear map. Voltage is read via a resistor divider (R1 = 100kΩ, R2 = 82kΩ) on the ADC, averaged over 16 readings.
+The percentage then falls more evenly as the battery runs down. Voltage is read via a resistor divider (R1 = 100kΩ, R2 = 82kΩ) on the ADC, averaged over 16 readings.
 
 ---
 
@@ -135,7 +135,7 @@ Only Year is multi-byte (little-endian). All other fields are single bytes.
 
 ## Metadata JSON Formats
 
-Each Metadata characteristic carries a compact JSON string (max 128–256 bytes depending on characteristic). Keys are optional — absent keys mean the capability is not present.
+Each Metadata characteristic carries a compact JSON string (max 128–256 bytes depending on characteristic). Keys are optional, and absent keys mean the capability is not present.
 
 ### Index
 ```json
@@ -149,9 +149,9 @@ Read this first. It lists which metadata characteristics are populated on this d
 ```
 | Field | Type | Description |
 |-------|------|-------------|
-| `type` | string | Battery chemistry — e.g. `"LiPo"`, `"li-ion"` |
+| `type` | string | Battery chemistry, e.g. `"LiPo"`, `"li-ion"` |
 | `cap` | number | Capacity in mAh |
-| `io` | string | Charging connector — e.g. `"USB-C"`, `"microusb"` |
+| `io` | string | Charging connector, e.g. `"USB-C"`, `"microusb"` |
 | `v` | number | Charge voltage |
 
 ### Lights (`META_LIGHTS`)
@@ -161,7 +161,7 @@ Read this first. It lists which metadata characteristics are populated on this d
 | Field | Type | Description |
 |-------|------|-------------|
 | `qty` | number | Number of LEDs |
-| `type` | string | LED chipset — e.g. `"WS2812B"`, `"SK6812"` |
+| `type` | string | LED chipset, e.g. `"WS2812B"`, `"SK6812"` |
 | `pin` | number | Data pin number |
 
 ### Audio (`META_AUDIO`)
@@ -170,7 +170,7 @@ Read this first. It lists which metadata characteristics are populated on this d
 ```
 | Field | Type | Description |
 |-------|------|-------------|
-| `type` | string | Microphone interface — `"PDM"`, `"I2S"`, `"analog"` |
+| `type` | string | Microphone interface: `"PDM"`, `"I2S"`, `"analog"` |
 | `fft` | number | FFT bin count used for analysis |
 
 ### Sensors (`META_SENSORS`)
@@ -185,7 +185,7 @@ Read this first. It lists which metadata characteristics are populated on this d
 | Field | Type | Description |
 |-------|------|-------------|
 | `img` | string | Thumbnail URL for device card in app |
-| `ui` | string | UI layout hint — `"classic"`, `"glowflora-clip"`, etc. |
+| `ui` | string | UI layout hint: `"classic"`, `"glowflora-clip"`, etc. |
 | `theme` | string | Hex accent color for device card |
 | `meta` | string | URL to full hosted device profile JSON (optional) |
 

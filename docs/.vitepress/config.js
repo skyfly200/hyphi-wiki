@@ -2,7 +2,7 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   title: 'Hyphi Wiki',
-  description: 'Open hardware documentation — OWLS protocol, GlowFlora, firmware, and DIY guides',
+  description: 'How to build, set up and fix Hyphi lights.',
   lang: 'en-US',
 
   head: [
@@ -146,7 +146,7 @@ export default defineConfig({
 
     footer: {
       message: 'Open Hardware · Open Source · Open Protocol',
-      copyright: '© 2026 Hyphi — Built with VitePress'
+      copyright: '© 2026 Hyphi. Built with VitePress'
     },
 
     search: {

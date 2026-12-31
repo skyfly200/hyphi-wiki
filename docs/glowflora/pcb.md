@@ -5,14 +5,14 @@
 *Names on this page: Hyphi Stem (was GlowFlora Clip).*
 
 <ImageCarousel :images="[
-  { src: '/images/glowflora/pcb-home-angled.png', caption: 'PCB — angled view' },
-  { src: '/images/glowflora/pcb-home-top.png',    caption: 'PCB — top' },
-  { src: '/images/glowflora/pcb-home-back.png',   caption: 'PCB — back' },
-  { src: '/images/glowflora/pcb-home-bottom.png', caption: 'PCB — bottom' },
-  { src: '/images/glowflora/pcb-home-front.png',  caption: 'PCB — front edge' },
-  { src: '/images/glowflora/pcb-home-left.png',   caption: 'PCB — left' },
-  { src: '/images/glowflora/pcb-home-right.png',  caption: 'PCB — right' },
-  { src: '/images/glowflora/pcb-home-side.png',   caption: 'PCB — side' },
+  { src: '/images/glowflora/pcb-home-angled.png', caption: 'PCB, angled view' },
+  { src: '/images/glowflora/pcb-home-top.png',    caption: 'PCB, top' },
+  { src: '/images/glowflora/pcb-home-back.png',   caption: 'PCB, back' },
+  { src: '/images/glowflora/pcb-home-bottom.png', caption: 'PCB, bottom' },
+  { src: '/images/glowflora/pcb-home-front.png',  caption: 'PCB, front edge' },
+  { src: '/images/glowflora/pcb-home-left.png',   caption: 'PCB, left' },
+  { src: '/images/glowflora/pcb-home-right.png',  caption: 'PCB, right' },
+  { src: '/images/glowflora/pcb-home-side.png',   caption: 'PCB, side' },
 ]" />
 
 Hyphi PCBs are manufactured at **JLCPCB** with SMT assembly. This page covers the settings and export workflow used for GlowFlora boards.
@@ -23,10 +23,10 @@ Hyphi PCBs are manufactured at **JLCPCB** with SMT assembly. This page covers th
 |-----------|-------|
 | Layers | 2 |
 | PCB Color | Black |
-| Surface finish | ENIG (gold) — recommended for longevity |
+| Surface finish | ENIG (gold), recommended for longevity |
 | Copper weight | 1 oz |
 | Min hole size | 0.3mm |
-| SMT Assembly | Yes — JLCPCB economic SMT |
+| SMT Assembly | Yes, JLCPCB economic SMT |
 
 ## EasyEDA → JLCPCB Export Workflow
 
@@ -35,7 +35,7 @@ Hyphi PCBs are manufactured at **JLCPCB** with SMT assembly. This page covers th
 3. Export **CPL** (Component Placement List) as CSV
 4. Upload Gerber zip to [jlcpcb.com](https://jlcpcb.com)
 5. Enable **SMT Assembly**, upload BOM + CPL
-6. Review component matches — fix any unmatched parts manually
+6. Review component matches and fix any unmatched parts manually
 7. Confirm 3D preview before ordering
 
 ## Design Rules

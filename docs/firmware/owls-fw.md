@@ -12,7 +12,7 @@ Home devices (Hyphi Planter, etc.) run WLED and are not currently managed by Hyp
 
 ## How It Works
 
-Hyphi Hub (running in the browser on Android/Chrome) connects over BLE and reads/writes OWLS GATT characteristics directly. There is no Wi-Fi or cloud involved — the app talks to the device peer-to-peer over Bluetooth.
+Hyphi Hub (running in the browser on Android/Chrome) connects over BLE and reads/writes OWLS GATT characteristics directly. There is no Wi-Fi or cloud involved. The app talks to the device peer-to-peer over Bluetooth.
 
 ```
 Hyphi Hub PWA  ──BLE──▶  OWLS GATT Server  ──▶  LED hardware
@@ -53,8 +53,8 @@ OWLS firmware source will be linked here once the repo is public. Currently in p
 
 Home devices currently run WLED only and are not reachable from Hyphi Hub. A few paths to change that are being explored:
 
-- **BLE bridge layer** — a thin firmware shim running alongside WLED on the ESP32 that translates OWLS BLE writes to WLED's local HTTP JSON API
-- **Wi-Fi / mDNS discovery** — Hyphi Hub discovering home devices over the local network instead of BLE
-- **WLED plugin / usermod** — contributing an OWLS usermod to WLED directly
+- **BLE bridge layer:** a thin firmware shim running alongside WLED on the ESP32 that translates OWLS BLE writes to WLED's local HTTP JSON API
+- **Wi-Fi / mDNS discovery:** Hyphi Hub discovering home devices over the local network instead of BLE
+- **WLED plugin / usermod:** contributing an OWLS usermod to WLED directly
 
-No timeline set — contributions welcome once the firmware repo is public.
+No timeline yet. Contributions are welcome once the firmware repo is public.

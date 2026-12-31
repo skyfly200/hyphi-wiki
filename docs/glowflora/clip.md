@@ -6,13 +6,13 @@
 
 ![Hyphi Stem](/images/glowflora/clip-v1.jpg)
 
-The Hyphi Stem is a compact, battery-powered LED art piece that clips onto bags, costumes, tents, and festival gear.
+The Hyphi Stem is a small glowing lily on a bendable stem. It runs on a coin cell and clips onto bags, costumes and tents.
 
 ## Specs
 
 | | |
 |-|-|
-| MCU | — (no microcontroller) |
+| MCU | None |
 | LEDs | LED filament |
 | Power | CR2032 coin cell |
 | Designed in | EasyEDA |
@@ -22,4 +22,4 @@ The Hyphi Stem is a compact, battery-powered LED art piece that clips onto bags,
 
 - On/off switch on battery holder
 - Clip/mount hardware for bags, costumes, and gear
-- Simple, no-firmware construction — fully handmade
+- Made by hand, with no firmware

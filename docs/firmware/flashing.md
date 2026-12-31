@@ -6,11 +6,11 @@
 
 How to flash WLED onto GlowFlora home devices, or custom BLE firmware onto wearable and flow-line devices.
 
-## Method 1 — WLED Web Installer (Easiest)
+## Method 1: WLED Web Installer (Easiest)
 
 For flashing stock WLED only, no toolchain needed:
 
-1. Open **Chrome or Edge** (Web Serial required — not Firefox/Safari)
+1. Open **Chrome or Edge** (Web Serial required, so not Firefox or Safari)
 2. Go to [install.wled.me](https://install.wled.me)
 3. Connect device via USB-C
 4. Click **Install** and select your port
@@ -20,7 +20,7 @@ For flashing stock WLED only, no toolchain needed:
 If the device isn't detected, hold the **BOOT** button while plugging in USB to force bootloader mode.
 :::
 
-## Method 2 — esptool (Command Line)
+## Method 2: esptool (Command Line)
 
 For flashing pre-built `.bin` firmware files:
 
@@ -46,7 +46,7 @@ esptool.py --chip esp32c3 --port /dev/ttyUSB0 \
 - Linux: `/dev/ttyUSB0` or `/dev/ttyACM0`
 - Windows: `COM3` (check Device Manager)
 
-## Method 3 — Arduino IDE / PlatformIO
+## Method 3: Arduino IDE / PlatformIO
 
 For building and flashing BLE device firmware from source:
 

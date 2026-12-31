@@ -2,14 +2,14 @@
 
 <StatusBadge type="wip" /> <StatusBadge type="hardware" label="BLE" />
 
-**Open Wireless Lighting Standard** — a BLE mesh protocol designed to unify all Hyphi devices under a single, open specification. OWLS lets any compatible device discover, sync, and control other devices on the same mesh without a central hub.
+**Open Wireless Lighting Standard.** An open standard for lights that work together. The goal is that any light can find the others nearby and stay in sync with them, with no central hub. Today it covers how an app controls one light, and the mesh part is a draft.
 
 ## Goals
 
-- **Device-agnostic** — any MCU with BLE (ESP32, Nordic nRF52xx, etc.) can implement OWLS
-- **Hub-free** — mesh topology, no single point of failure
-- **Open** — fully documented, free to implement
-- **Composable** — devices expose capability services; apps consume what they understand
+- **Device-agnostic:** any MCU with BLE (ESP32, Nordic nRF52xx, etc.) can implement OWLS
+- **Hub-free:** the lights pass messages to each other, so one failing doesn't stop the rest
+- **Open:** fully documented, free to implement
+- **Composable:** each light tells the app what it can do, and the app uses the parts it knows
 
 ## Status
 
@@ -24,7 +24,7 @@
 | Reference firmware | In progress |
 | Companion app SDK | Planned |
 
-## Quick Reference — Services
+## Services quick reference
 
 <UuidTable :rows="[
   { name: 'LED Control',     uuid: 'f82d2279-9f54-4851-8394-377d54fb99bb', desc: 'Power, mode, brightness, color, speed, cycle' },
