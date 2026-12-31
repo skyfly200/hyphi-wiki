@@ -1,6 +1,8 @@
-# GlowFlora Home — R&D
+# Hyphi Planter — R&D
 
 <StatusBadge type="wip" />
+
+*(was GlowFlora Home)*
 
 Early prototype development — wire stem fabrication and enclosure prototyping.
 

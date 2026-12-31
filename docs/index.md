@@ -12,7 +12,7 @@ hero:
 features:
   - icon: 🌸
     title: Products
-    details: "GlowFlora LED art hardware — Clip, Home, and Go. Schematics, BOM, PCB fabrication guides, and product overviews."
+    details: "GlowFlora LED art hardware — Stem, Planter, and Go. Schematics, BOM, PCB fabrication guides, and product overviews."
     link: /glowflora/
     linkText: Explore products
 
@@ -24,7 +24,7 @@ features:
 
   - icon: 🧰
     title: DIY Build Guides
-    details: Assembly guides for GlowFlora Clip and Home. LED wiring, power hookup, soldering tips, and current limit resistor config.
+    details: Assembly guides for Hyphi Stem and Planter. LED wiring, power hookup, soldering tips, and current limit resistor config.
     link: /diy/
     linkText: Start building
 

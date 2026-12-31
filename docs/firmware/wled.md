@@ -2,7 +2,9 @@
 
 <StatusBadge type="stable" /> <StatusBadge type="hardware" label="Home Devices" />
 
-[WLED](https://wled.me) is open-source LED effects firmware for ESP32. Hyphi home devices — GlowFlora Clip and GlowFlora Home — ship with WLED pre-flashed and ready to go.
+*Names on this page: Hyphi Stem (was GlowFlora Clip), Hyphi Planter (was GlowFlora Home).*
+
+[WLED](https://wled.me) is open-source LED effects firmware for ESP32. Hyphi home devices — Hyphi Stem and Hyphi Planter — ship with WLED pre-flashed and ready to go.
 
 ## What WLED Gives You
 

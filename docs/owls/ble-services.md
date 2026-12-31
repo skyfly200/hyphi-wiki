@@ -2,7 +2,9 @@
 
 <StatusBadge type="stable" />
 
-Full UUID reference for all OWLS BLE services and characteristics. Verified against Smart Sprout V1.1 firmware (`ble.h`).
+*Names on this page: Hyphi Sprout (was Smart Sprout).*
+
+Full UUID reference for all OWLS BLE services and characteristics. Verified against Hyphi Sprout V1.1 firmware (`ble.h`).
 
 ## LED Control Service
 

@@ -2,6 +2,8 @@
 
 <StatusBadge type="draft" />
 
+*Names on this page: Hyphi Stem (was GlowFlora Clip), Hyphi Planter (was GlowFlora Home), Hyphi Sprout (was Smart Sprout).*
+
 Device profiles are hosted JSON files that extend the BLE metadata with richer information — LED maps, audio presets, docs links, and UI hints — without being constrained by the 256-byte BLE characteristic limit.
 
 ## Why Hosted Profiles?
@@ -146,9 +148,9 @@ Official device profiles are hosted in the `hyphi-hub` repository and served as 
 
 | Device | Profile URL |
 |--------|-------------|
-| Smart Sprout V1.1 | [`/devices/smart-sprout-v1.1.json`](https://raw.githubusercontent.com/skyfly200/hyphi-hub/main/public/devices/smart-sprout-v1.1.json) |
-| GlowFlora Clip V1 | [`/devices/glowflora-clip-v1.json`](https://raw.githubusercontent.com/skyfly200/hyphi-hub/main/public/devices/glowflora-clip-v1.json) |
-| GlowFlora Home V1 | [`/devices/glowflora-home-v1.json`](https://raw.githubusercontent.com/skyfly200/hyphi-hub/main/public/devices/glowflora-home-v1.json) |
+| Hyphi Sprout V1.1 | [`/devices/smart-sprout-v1.1.json`](https://raw.githubusercontent.com/skyfly200/hyphi-hub/main/public/devices/smart-sprout-v1.1.json) |
+| Hyphi Stem V1 | [`/devices/glowflora-clip-v1.json`](https://raw.githubusercontent.com/skyfly200/hyphi-hub/main/public/devices/glowflora-clip-v1.json) |
+| Hyphi Planter V1 | [`/devices/glowflora-home-v1.json`](https://raw.githubusercontent.com/skyfly200/hyphi-hub/main/public/devices/glowflora-home-v1.json) |
 
 Profiles live in [`public/devices/`](https://github.com/skyfly200/hyphi-hub/tree/main/public/devices) in the hyphi-hub repo.
 
@@ -156,7 +158,7 @@ Profiles live in [`public/devices/`](https://github.com/skyfly200/hyphi-hub/tree
 
 In the firmware's `META_PROFILE` JSON string, add a `meta` key with the profile URL. Keep the full string under 256 bytes — use the raw GitHub URL or a short URL.
 
-**Example (Arduino, Smart Sprout V1.1):**
+**Example (Arduino, Hyphi Sprout V1.1):**
 ```cpp
 metaProfile.writeValue(
   "{\"img\":\"bit.ly/sprout-v1\",\"ui\":\"classic\",\"theme\":\"#2E7D32\","

@@ -1,10 +1,12 @@
 # Firmware Overview
 
+*Names on this page: Hyphi Stem (was GlowFlora Clip), Hyphi Planter (was GlowFlora Home).*
+
 Hyphi devices use different firmware depending on the product line.
 
 | Product Line | Firmware | Controlled By |
 |---|---|---|
-| Home (GlowFlora Home, Clip) | WLED | WLED app / web UI |
+| Home (Hyphi Planter, Stem) | WLED | WLED app / web UI |
 | Wearable & Flow | Custom BLE firmware | Hyphi Hub PWA |
 
 ---

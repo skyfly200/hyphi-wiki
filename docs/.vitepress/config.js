@@ -64,20 +64,20 @@ export default defineConfig({
           ]
         },
         {
-          text: 'GlowFlora Clip',
+          text: 'Hyphi Stem',
           items: [
-            { text: 'Clip Overview', link: '/glowflora/clip' },
-            { text: 'Build: Clip', link: '/diy/build-clip' },
+            { text: 'Stem Overview', link: '/glowflora/clip' },
+            { text: 'Build: Stem', link: '/diy/build-clip' },
           ]
         },
         {
-          text: 'GlowFlora Home',
+          text: 'Hyphi Planter',
           items: [
-            { text: 'Home Overview', link: '/glowflora/home' },
+            { text: 'Planter Overview', link: '/glowflora/home' },
             { text: 'R&D', link: '/glowflora/home-rnd' },
             { text: 'Schematic & BOM', link: '/glowflora/bom' },
             { text: 'PCB Fabrication', link: '/glowflora/pcb' },
-            { text: 'Build: Home', link: '/diy/build-home' },
+            { text: 'Build: Planter', link: '/diy/build-home' },
           ]
         },
         {
@@ -119,15 +119,15 @@ export default defineConfig({
           ]
         },
         {
-          text: 'GlowFlora Clip',
+          text: 'Hyphi Stem',
           items: [
-            { text: 'Build: Clip', link: '/diy/build-clip' },
+            { text: 'Build: Stem', link: '/diy/build-clip' },
           ]
         },
         {
-          text: 'GlowFlora Home',
+          text: 'Hyphi Planter',
           items: [
-            { text: 'Build: Home', link: '/diy/build-home' },
+            { text: 'Build: Planter', link: '/diy/build-home' },
             { text: 'Current Limit Config', link: '/diy/current-limit' },
           ]
         },

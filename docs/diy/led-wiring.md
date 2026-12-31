@@ -2,6 +2,8 @@
 
 <StatusBadge type="stable" />
 
+*Names on this page: Hyphi Planter (was GlowFlora Home).*
+
 Reference guide for wiring WS2812B addressable LEDs — the LED type used in all GlowFlora products.
 
 ## WS2812B Pinout
@@ -46,7 +48,7 @@ For longer strips (15+ LEDs), voltage drop along the strip causes LEDs at the fa
 GND ─────────────────────────────────────────────►
 ```
 
-For GlowFlora Home (30 LEDs) at full brightness, inject power at LED 15.
+For Hyphi Planter (30 LEDs) at full brightness, inject power at LED 15.
 
 ## Voltage
 

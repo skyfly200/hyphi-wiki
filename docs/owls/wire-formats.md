@@ -2,7 +2,9 @@
 
 <StatusBadge type="stable" />
 
-Detailed encoding for every OWLS characteristic. Verified against Smart Sprout V1.1 firmware.
+*Names on this page: Hyphi Sprout (was Smart Sprout).*
+
+Detailed encoding for every OWLS characteristic. Verified against Hyphi Sprout V1.1 firmware.
 
 ## Primitive Types
 

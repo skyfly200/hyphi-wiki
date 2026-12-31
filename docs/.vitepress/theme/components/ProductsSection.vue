@@ -23,12 +23,12 @@ const products = [
   {
     icon: '🌸',
     name: 'GlowFlora',
-    details: 'LED art hardware for festival, flow arts, and home — Clip, Home, and Go variants. Schematics, BOM, PCB fabrication, and build guides.',
+    details: 'LED art hardware for festival, flow arts, and home — Stem, Planter, and Go variants. Schematics, BOM, PCB fabrication, and build guides.',
     link: '/glowflora/',
   },
   {
     icon: '🌿',
-    name: 'Smart Sprout',
+    name: 'Hyphi Sprout',
     details: 'Coming soon.',
     link: null,
   },

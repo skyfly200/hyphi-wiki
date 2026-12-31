@@ -2,6 +2,8 @@
 
 <StatusBadge type="stable" />
 
+*Names on this page: Hyphi Stem (was GlowFlora Clip).*
+
 <ImageCarousel :images="[
   { src: '/images/glowflora/pcb-home-angled.png', caption: 'PCB — angled view' },
   { src: '/images/glowflora/pcb-home-top.png',    caption: 'PCB — top' },
@@ -49,5 +51,5 @@ JLCPCB economic SMT constraints to keep in mind:
 | Smallest SMT package | 0402 (preferred for hand rework: 0603+) |
 
 ::: warning 0402 rework
-GlowFlora Clip uses 0402 passives for density. These are not hand-solderable without a hot air station. If you're building from bare boards, source 0603 equivalents and modify the footprint, or use the JLCPCB assembled version.
+Hyphi Stem uses 0402 passives for density. These are not hand-solderable without a hot air station. If you're building from bare boards, source 0603 equivalents and modify the footprint, or use the JLCPCB assembled version.
 :::

@@ -2,6 +2,8 @@
 
 <StatusBadge type="stable" />
 
+*Names on this page: Hyphi Stem (was GlowFlora Clip), Hyphi Planter (was GlowFlora Home).*
+
 How to flash WLED onto GlowFlora home devices, or custom BLE firmware onto wearable and flow-line devices.
 
 ## Method 1 — WLED Web Installer (Easiest)
@@ -52,7 +54,7 @@ For building and flashing BLE device firmware from source:
 1. Install ESP32 board support: Preferences → Additional Boards URL:
    `https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json`
 2. Board Manager → Install **esp32 by Espressif**
-3. Select board: **XIAO_ESP32C3** (Clip) or **XIAO_ESP32S3** (Home)
+3. Select board: **XIAO_ESP32C3** (Stem) or **XIAO_ESP32S3** (Planter)
 4. Select port and click Upload
 
 **PlatformIO:**

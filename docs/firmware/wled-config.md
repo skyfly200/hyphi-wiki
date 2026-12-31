@@ -2,13 +2,15 @@
 
 <StatusBadge type="stable" />
 
+*Names on this page: Hyphi Stem (was GlowFlora Clip), Hyphi Planter (was GlowFlora Home).*
+
 GlowFlora-specific WLED settings for correct LED count, current limiting, and performance.
 
 ## LED Preferences
 
 **WLED UI → Config → LED Preferences**
 
-### GlowFlora Clip
+### Hyphi Stem {#glowflora-clip}
 
 | Setting | Value |
 |---------|-------|
@@ -19,7 +21,7 @@ GlowFlora-specific WLED settings for correct LED count, current limiting, and pe
 | Maximum brightness | `200` |
 | Maximum current | `400` mA |
 
-### GlowFlora Home
+### Hyphi Planter {#glowflora-home}
 
 | Setting | Value |
 |---------|-------|

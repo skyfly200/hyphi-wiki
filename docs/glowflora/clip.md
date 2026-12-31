@@ -1,10 +1,12 @@
-# GlowFlora Clip
+# Hyphi Stem
 
 <StatusBadge type="hardware" /> <StatusBadge type="stable" label="Available" />
 
-![GlowFlora Clip](/images/glowflora/clip-v1.jpg)
+*(was GlowFlora Clip)*
 
-The GlowFlora Clip is a compact, battery-powered LED art piece that clips onto bags, costumes, tents, and festival gear.
+![Hyphi Stem](/images/glowflora/clip-v1.jpg)
+
+The Hyphi Stem is a compact, battery-powered LED art piece that clips onto bags, costumes, tents, and festival gear.
 
 ## Specs
 

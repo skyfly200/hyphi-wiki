@@ -2,9 +2,11 @@
 
 <StatusBadge type="stable" />
 
-Bill of materials for GlowFlora Home V1.0 PCB (Prototype V2). All SMT components are sourced from LCSC and assembled by JLCPCB.
+*Names on this page: Hyphi Planter (was GlowFlora Home).*
 
-## GlowFlora Home V1.0 — Full BOM
+Bill of materials for Hyphi Planter V1.0 PCB (Prototype V2). All SMT components are sourced from LCSC and assembled by JLCPCB.
+
+## Hyphi Planter V1.0 — Full BOM {#glowflora-home-v1-0-—-full-bom}
 
 | No. | Qty | Ref(s) | Part | Value | LCSC |
 |-----|-----|--------|------|-------|------|
