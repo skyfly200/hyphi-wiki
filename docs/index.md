@@ -5,7 +5,13 @@ title: Hyphi Wiki
 hero:
   name: Hyphi Wiki
   text: Guides & Documentation
-  tagline: How to build, set up and fix Hyphi lights, plus the Hyphi Hub app and the OWLS spec.
+  # One <span> for each line. The first is styled larger, see .tagline in styles/index.scss
+  tagline: >-
+    <span>Learn to set up your Hyphi lights.</span>
+    <span>Build your own.</span>
+    <span>Fix one that stops working.</span>
+    <span>Get to know the Hyphi Hub app.</span>
+    <span>Read the OWLS spec.</span>
   image:
     src: /ColorLogo.svg
     alt: Hyphi
