@@ -2,7 +2,7 @@
 
 <StatusBadge type="stable" label="NFC/QR" /> <StatusBadge type="draft" label="BLE Mesh" />
 
-How Hyphi devices are discovered and paired by Hyphi Hub — via BLE scan, NFC tap, or QR code.
+Three ways to connect a light to Hyphi Hub: scan for it, tap it with your phone, or read its QR code.
 
 ## BLE Scan
 
@@ -31,7 +31,7 @@ Smart Sprout
 The app reads the tag, extracts the name hint, and opens the BLE picker pre-filtered to that device name.
 
 ::: tip Writing NFC tags
-Use any standard NFC writing app (e.g. NFC Tools on Android). Write a plain text NDEF record — no special encoding required.
+Use any standard NFC writing app (e.g. NFC Tools on Android). Write a plain text NDEF record. It needs no special encoding.
 :::
 
 ## QR Code Format

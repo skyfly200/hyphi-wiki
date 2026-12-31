@@ -4,7 +4,7 @@
 
 *Names on this page: Hyphi Stem (was GlowFlora Clip), Hyphi Planter (was GlowFlora Home), Hyphi Sprout (was Smart Sprout).*
 
-Device profiles are hosted JSON files that extend the BLE metadata with richer information — LED maps, audio presets, docs links, and UI hints — without being constrained by the 256-byte BLE characteristic limit.
+A device profile is a small JSON file online that tells the app more about a light: where each LED sits, its sound presets and links to its docs. The light itself can only send 256 bytes at a time, so the rest lives here.
 
 ## Why Hosted Profiles?
 
@@ -32,7 +32,7 @@ Device (BLE)                         App
     │                                  │  cache locally, build UI
 ```
 
-The `meta` field in `META_PROFILE` is optional. Devices without it still work — the app falls back to the compact BLE metadata.
+The `meta` field in `META_PROFILE` is optional. Devices without it still work, and the app falls back to the compact BLE metadata.
 
 ## Profile Schema
 
@@ -94,7 +94,7 @@ The `meta` field in `META_PROFILE` is optional. Devices without it still work �
 
 | Field | Type | Description |
 |-------|------|-------------|
-| `id` | string | Unique device identifier — `"{product}-v{major}.{minor}"` |
+| `id` | string | Unique device identifier: `"{product}-v{major}.{minor}"` |
 | `name` | string | Human-readable display name |
 | `sku` | string | Product SKU |
 | `hw_version` | string | Hardware revision |
@@ -102,16 +102,16 @@ The `meta` field in `META_PROFILE` is optional. Devices without it still work �
 | `docs` | string | Link to wiki page for this device |
 | `firmware_repo` | string | GitHub repo for firmware |
 | `theme` | string | Hex accent color for device card in app |
-| `ui` | string | UI layout hint — `"classic"`, `"glowflora-clip"`, `"glowflora-home"` |
+| `ui` | string | UI layout hint: `"classic"`, `"glowflora-clip"`, `"glowflora-home"` |
 | `img` | string | Thumbnail image URL for device card |
 
 **`power`**
 
 | Field | Type | Description |
 |-------|------|-------------|
-| `type` | string | Battery chemistry — `"LiPo"`, `"li-ion"` |
+| `type` | string | Battery chemistry: `"LiPo"`, `"li-ion"` |
 | `cap` | number | Capacity in mAh |
-| `io` | string | Charging connector — `"USB-C"`, `"microusb"` |
+| `io` | string | Charging connector: `"USB-C"`, `"microusb"` |
 | `v` | number | Charge voltage |
 
 **`leds`**
@@ -119,18 +119,18 @@ The `meta` field in `META_PROFILE` is optional. Devices without it still work �
 | Field | Type | Description |
 |-------|------|-------------|
 | `qty` | number | Total LED count |
-| `type` | string | LED chipset — `"WS2812B"`, `"SK6812"` |
+| `type` | string | LED chipset: `"WS2812B"`, `"SK6812"` |
 | `pin` | number | Data pin number (if applicable) |
-| `map` | array | Per-LED positions for visualization — `{ id, x, y, lbl }` — `x`/`y` are 0–100 percentages |
-| `groups` | array | Named LED groups — `{ name, ids[] }` |
+| `map` | array | Per-LED positions for visualization: `{ id, x, y, lbl }`. `x`/`y` are 0–100 percentages |
+| `groups` | array | Named LED groups: `{ name, ids[] }` |
 
 **`audio`**
 
 | Field | Type | Description |
 |-------|------|-------------|
-| `type` | string | Mic interface — `"PDM"`, `"I2S"`, `"analog"` |
+| `type` | string | Mic interface: `"PDM"`, `"I2S"`, `"analog"` |
 | `fft` | number | FFT sample count |
-| `viz` | array | Audio visualizer presets — `{ id, name }` |
+| `viz` | array | Audio visualizer presets: `{ id, name }` |
 
 **`sensors`**
 
@@ -156,7 +156,7 @@ Profiles live in [`public/devices/`](https://github.com/skyfly200/hyphi-hub/tree
 
 ## Adding a Profile to Firmware
 
-In the firmware's `META_PROFILE` JSON string, add a `meta` key with the profile URL. Keep the full string under 256 bytes — use the raw GitHub URL or a short URL.
+In the firmware's `META_PROFILE` JSON string, add a `meta` key with the profile URL. Keep the full string under 256 bytes, and use the raw GitHub URL or a short URL.
 
 **Example (Arduino, Hyphi Sprout V1.1):**
 ```cpp
@@ -173,7 +173,7 @@ The `META_PROFILE` characteristic holds up to 256 bytes. The `meta` URL + other 
 ## Creating a Profile for a New Device
 
 1. Copy an existing profile from `public/devices/` as a starting point.
-2. Update all fields — `id`, `name`, `sku`, `hw_version`, `mcu`, `leds`, `audio`, `sensors`.
+2. Update all fields: `id`, `name`, `sku`, `hw_version`, `mcu`, `leds`, `audio`, `sensors`.
 3. Add it to `public/devices/` in the `hyphi-hub` repo.
 4. Reference the raw URL from the firmware's `META_PROFILE` characteristic.
 5. Add it to the table above.

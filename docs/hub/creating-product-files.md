@@ -1,8 +1,6 @@
 # Creating Product Files for the Hyphi Viewer
 
-This guide walks you through producing every file needed to get a product
-rendering in the Hyphi 3D viewer and Hyphi Hub — from a Blender model to a
-finished `.hpkg` package.
+How to get a light into the Hyphi 3D viewer, from a Blender model to a finished `.hpkg` file.
 
 ---
 
@@ -31,9 +29,9 @@ finished `.hpkg` package.
 
 ---
 
-## Step 1 — Model your product in Blender
+## Step 1: Model your product in Blender
 
-### 1.1 — One object per part
+### 1.1 One object per part
 
 Each **assembly part** (base, stem, petal, PCB, etc.) must be a separate Blender
 object. Name them to match the `id` fields you plan to use in `assembly.json`.
@@ -46,7 +44,7 @@ stem       ← poseable stem
 petal-0    ← petal 1  (others are instances with different rotation)
 ```
 
-### 1.2 — Set the product origin
+### 1.2 Set the product origin
 
 Place each object's **origin at its natural pivot point**:
 - `base` → centre of the bottom face (where it sits on a surface)
@@ -55,12 +53,12 @@ Place each object's **origin at its natural pivot point**:
 
 The product's global origin (world 0, 0, 0) should be at the base's bottom centre.
 
-### 1.3 — Scale in metres
+### 1.3 Scale in metres
 
 Blender defaults to metres. Keep it that way. A 28 cm tall product = 0.28 m
 in Blender. Verify: `Scene Properties → Units → Unit System = Metric`.
 
-### 1.4 — UV1 unwrap (for diffuse/normal/roughness)
+### 1.4 UV1 unwrap (for diffuse/normal/roughness)
 
 For each part:
 1. Select the object, enter **Edit Mode**
@@ -68,7 +66,7 @@ For each part:
 3. `U → Smart UV Project` (or manual unwrap for better results)
 4. Confirm the UV layout looks clean with minimal overlaps
 
-### 1.5 — UV2 unwrap (for lightmap baking)
+### 1.5 UV2 unwrap (for lightmap baking)
 
 UV2 is a **second, non-overlapping UV channel** required for baked lightmaps.
 
@@ -79,18 +77,18 @@ UV2 is a **second, non-overlapping UV channel** required for baked lightmaps.
 
 ---
 
-## Step 2 — Record LED positions from Blender
+## Step 2: Record LED positions from Blender
 
-### 2.1 — Place LED empties
+### 2.1 Place LED empties
 
 For each physical LED on the product:
 1. In the exact position of the LED's centre, add an **Empty → Plain Axes**
    (`Shift+A → Empty → Plain Axes`)
 2. Orient the empty so its **+Z axis points in the LED's emission direction**
    (outward from the PCB surface)
-3. Name the empty: `LED_{stripId}_{indexInStrip}` — e.g. `LED_0_7`
+3. Name the empty: `LED_{stripId}_{indexInStrip}`, e.g. `LED_0_7`
 
-### 2.2 — Export positions with a Python script
+### 2.2 Export positions with a Python script
 
 Run this script in Blender's **Scripting** workspace to generate `leds.json`:
 
@@ -154,9 +152,9 @@ print(f"Exported {len(leds)} LEDs to {path}")
 
 ---
 
-## Step 3 — Export GLB models
+## Step 3: Export GLB models
 
-### 3.1 — Export each part separately
+### 3.1 Export each part separately
 
 For each part object in Blender:
 
@@ -170,7 +168,7 @@ For each part object in Blender:
    - **Animation**: Off (static parts only)
 4. Save to `models/{part-id}.glb`
 
-### 3.2 — Apply Draco compression
+### 3.2 Apply Draco compression
 
 ```bash
 # Install once
@@ -188,16 +186,16 @@ Typical reduction: 60–80% smaller file size.
 
 ---
 
-## Step 4 — Bake lightmaps
+## Step 4: Bake lightmaps
 
 Choose **Option A** (Blender, highest quality) or **Option B** (browser, fastest setup).
 
-### Option A — Blender AO bake
+### Option A: Blender AO bake
 
 1. Switch render engine to **Cycles**
 2. Select the part mesh
 3. In the **UV Editor**, make sure **UV2** (the lightmap channel) is active
-4. Add a new **Image Texture** node to the material — **do not connect it** —
+4. Add a new **Image Texture** node to the material. **Do not connect it**,
    just select it (this is where Blender writes the bake)
    - Create a new image: `512 × 512`, black background
 5. In **Render Properties → Bake**:
@@ -215,7 +213,7 @@ Choose **Option A** (Blender, highest quality) or **Option B** (browser, fastest
 Use **Bake Type: Combined** with only Indirect and AO checked. This captures colour bleeding from nearby coloured surfaces.
 :::
 
-### Option B — Browser bake (no Blender needed)
+### Option B: Browser bake (no Blender needed)
 
 Open the product page in a browser, then in the browser console:
 
@@ -255,9 +253,9 @@ The baker runs 2 samples per animation frame and completes 128 passes
 
 ---
 
-## Step 5 — Export textures
+## Step 5: Export textures
 
-### 5.1 — Prepare texture maps in Blender
+### 5.1 Prepare texture maps in Blender
 
 For each part:
 1. Set up a **PBR material** with Diffuse, Normal, and Roughness nodes
@@ -266,7 +264,7 @@ For each part:
    - Normal → `{part}-normal.png` (Linear, OpenGL convention)
    - Roughness → `{part}-roughness.png` (Linear, greyscale)
 
-### 5.2 — Convert to WebP
+### 5.2 Convert to WebP
 
 ```bash
 # Diffuse (lossy, sRGB)
@@ -279,7 +277,7 @@ cwebp -lossless textures/base-roughness.png -o textures/base-roughness.webp
 
 ---
 
-## Step 6 — Write `assembly.json`
+## Step 6: Write `assembly.json`
 
 `assembly.json` defines the part hierarchy, runtime materials, explode offsets,
 and the scroll sequence that drives the camera.
@@ -342,12 +340,12 @@ and the scroll sequence that drives the camera.
 ```
 
 ::: tip Explode offset tips
-Use your Blender scene to measure the final exploded position for each part. `explodeOrder` staggers the animation — parts at order 0 move first. The viewer lerps `explodeFactor` from 0→1 as the user scrolls through the explode phases.
+Use your Blender scene to measure the final exploded position for each part. `explodeOrder` staggers the animation. Parts at order 0 move first. The viewer lerps `explodeFactor` from 0→1 as the user scrolls through the explode phases.
 :::
 
 ---
 
-## Step 7 — Test in the viewer
+## Step 7: Test in the viewer
 
 1. Put your files in the expected paths:
    ```
@@ -364,7 +362,7 @@ Use your Blender scene to measure the final exploded position for each part. `ex
    python3 -m http.server 8080
    ```
 4. Open `http://localhost:8080/products/my-product.html`
-5. Scroll through the page — verify each phase looks correct
+5. Scroll through the page and verify each phase looks correct
 6. In the browser console, test live swap:
    ```js
    __hyphi_viewer.swapTexture('base', '/textures/my-product/base-diffuse-v2.webp')
@@ -372,7 +370,7 @@ Use your Blender scene to measure the final exploded position for each part. `ex
 
 ---
 
-## Step 8 — Package as `.hpkg`
+## Step 8: Package as `.hpkg`
 
 ```python
 import zipfile, pathlib, json, time

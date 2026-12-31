@@ -5,44 +5,44 @@ title: Hyphi Wiki
 hero:
   name: Hyphi Wiki
   text: Guides & Documentation
-  tagline: GlowFlora hardware, WLED and BLE firmware, DIY build guides, Hyphi Hub, and the open OWLS protocol spec.
+  tagline: How to build, set up and fix Hyphi lights, plus the Hyphi Hub app and the OWLS spec.
   image:
     src: /ColorLogo.svg
     alt: Hyphi
 features:
   - icon: 🌸
     title: Products
-    details: "GlowFlora LED art hardware — Stem, Planter, and Go. Schematics, BOM, PCB fabrication guides, and product overviews."
+    details: "The Stem, Planter and Go lights: what's in them, the parts list and how the circuit board is made."
     link: /glowflora/
     linkText: Explore products
 
   - icon: 💾
     title: Firmware
-    details: "WLED for Home devices — setup, config, and OTA. Custom BLE firmware for wearable and flow-line devices via the OWLS protocol."
+    details: "The software inside the lights. The Planter runs WLED, and the wearables run our own."
     link: /firmware/
     linkText: Firmware docs
 
   - icon: 🧰
     title: DIY Build Guides
-    details: Assembly guides for Hyphi Stem and Planter. LED wiring, power hookup, soldering tips, and current limit resistor config.
+    details: Build a Hyphi Stem or Planter step by step, with help on soldering, LED wiring and power.
     link: /diy/
     linkText: Start building
 
   - icon: 📱
     title: Hyphi Hub
-    details: Open-source PWA for controlling OWLS devices over Web Bluetooth. No install, no cloud. Supports BLE scan, NFC tap, and QR pairing. iOS via Bluefy.
+    details: The app that controls your lights. It opens in your phone's browser, so there's nothing to install. Find a light by scanning, tapping or a QR code.
     link: /hub/
     linkText: Hub docs
 
   - icon: 🦉
     title: OWLS Protocol
-    details: Open Wireless Lighting Standard, the open BLE mesh protocol powering Hyphi devices. Full service and UUID reference, characteristic formats, and mesh topology.
+    details: Our open standard for lights that work together. Read the draft spec and the full message reference.
     link: /owls/
     linkText: Read the spec
 
   - icon: 🪛
     title: Repair Guides
-    details: Coming soon. Troubleshooting, component replacement, and repair guides for Hyphi hardware.
+    details: "Coming soon: how to find what's wrong with a light and fix it."
 ---
 
 <ProductsSection />

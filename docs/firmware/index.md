@@ -11,17 +11,17 @@ Hyphi devices use different firmware depending on the product line.
 
 ---
 
-## WLED — Home Devices
+## WLED for home devices
 
 [WLED](https://wled.me) is open source LED effects firmware for ESP32. Hyphi home devices ship with WLED pre-flashed.
 
-- [WLED Setup →](./wled-setup) — First flash and network config
-- [WLED Custom Config →](./wled-config) — LED count, current limit, presets
-- [Flashing Guide →](./flashing) — esptool, Arduino IDE, web flasher
-- [OTA Updates →](./ota) — Over-the-air firmware updates
+- [WLED Setup →](./wled-setup): First flash and network config
+- [WLED Custom Config →](./wled-config): LED count, current limit, presets
+- [Flashing Guide →](./flashing): esptool, Arduino IDE, web flasher
+- [OTA Updates →](./ota): Over-the-air firmware updates
 
-## BLE Devices — Wearable & Flow
+## Wearable and flow devices
 
-Wearable and flow-line devices run custom BLE firmware implementing the OWLS protocol. They connect directly to the [Hyphi Hub](https://github.com/skyfly200/hyphi-hub) PWA over Bluetooth — no Wi-Fi or cloud required.
+Wearable and flow-line devices run custom BLE firmware implementing the OWLS protocol. They connect straight to the Hyphi Hub app on your phone, so they work without Wi-Fi.
 
-- [BLE Device Firmware →](./owls-fw) — Build, flash, and service status
+- [BLE Device Firmware →](./owls-fw): Build, flash, and service status

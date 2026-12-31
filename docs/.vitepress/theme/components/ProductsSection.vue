@@ -23,7 +23,7 @@ const products = [
   {
     icon: '🌸',
     name: 'GlowFlora',
-    details: 'LED art hardware for festival, flow arts, and home — Stem, Planter, and Go variants. Schematics, BOM, PCB fabrication, and build guides.',
+    details: "Glowing flowers to wear or put on a shelf. See what's inside and how to build one.",
     link: '/glowflora/',
   },
   {

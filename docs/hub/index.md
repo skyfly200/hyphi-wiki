@@ -2,7 +2,7 @@
 
 <StatusBadge type="wip" />
 
-**Hyphi Hub** is the open-source PWA companion app for controlling OWLS-compatible devices over Bluetooth. It runs entirely in the browser — no app store, no install, no cloud.
+**Hyphi Hub** is the open-source PWA companion app for controlling OWLS-compatible devices over Bluetooth. It runs in your browser, so there's nothing to install.
 
 - Source: [github.com/skyfly200/hyphi-hub](https://github.com/skyfly200/hyphi-hub)
 - License: **MIT**
@@ -17,7 +17,7 @@
 
 ## Browser Support
 
-Web Bluetooth has limited browser support — Hyphi Hub works best on Chrome for Android.
+Web Bluetooth has limited browser support. Hyphi Hub works best on Chrome for Android.
 
 | Browser | BLE Control | NFC | QR |
 |---------|------------|-----|----|
@@ -31,9 +31,9 @@ Web Bluetooth has limited browser support — Hyphi Hub works best on Chrome for
 
 ## iOS
 
-Safari on iPhone and iPad does not support Web Bluetooth. The workaround is **[Bluefy](https://apps.apple.com/app/bluefy-web-ble-browser/id1492822055)** — a Web Bluetooth-enabled browser available on the App Store. Open Hyphi Hub in Bluefy to get full BLE control on iOS.
+Safari on iPhone and iPad does not support Web Bluetooth. The workaround is **[Bluefy](https://apps.apple.com/app/bluefy-web-ble-browser/id1492822055)**, a Web Bluetooth-enabled browser available on the App Store. Open Hyphi Hub in Bluefy to get full BLE control on iOS.
 
 ## Pages
 
-- [Device Discovery →](./discovery) — BLE scan, NFC tap, QR pairing
-- [Device Profiles →](./device-profiles) — Hosted JSON profiles for extended device metadata
+- [Device Discovery →](./discovery): BLE scan, NFC tap, QR pairing
+- [Device Profiles →](./device-profiles): Hosted JSON profiles for extended device metadata

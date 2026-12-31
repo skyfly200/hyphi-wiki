@@ -2,14 +2,14 @@
 
 <StatusBadge type="stable" />
 
-WLED is open-source firmware for addressable LEDs. Hyphi devices ship with WLED pre-flashed. This guide covers first-time setup and network configuration.
+WLED is the free, open source software that runs the LEDs in the Hyphi Planter. It's already installed. This page gets it onto your Wi-Fi.
 
 ## First Boot
 
 1. Power on the device
 2. WLED creates a Wi-Fi access point: **`WLED-AP`** (password: `wled1234`)
 3. Connect to `WLED-AP` from your phone or laptop
-4. Browser opens automatically to `4.3.2.1` — if not, navigate there manually
+4. The browser opens `4.3.2.1` by itself. If it doesn't, type that address.
 5. You're in the WLED UI
 
 ## Connect to Your Wi-Fi
@@ -43,5 +43,5 @@ Before using effects, set the correct LED count for your device:
 |---------|-----|
 | `WLED-AP` not appearing | Hold BOOT button 5s to reset Wi-Fi config |
 | LEDs all wrong color | Check RGB order setting (GRB is most common for WS2812B) |
-| LEDs flickering | Check power supply, add decoupling cap — see [Current Limit](../diy/current-limit) |
+| LEDs flickering | Check power supply, add decoupling cap, see [Current Limit](../diy/current-limit) |
 | Can't reach `4.3.2.1` | Disable mobile data, connect only to `WLED-AP` |

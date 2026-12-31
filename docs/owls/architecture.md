@@ -4,7 +4,7 @@
 
 *Names on this page: Hyphi Stem (was GlowFlora Clip), Hyphi Planter (was GlowFlora Home), Hyphi Sprout (was Smart Sprout).*
 
-OWLS is structured as a layered BLE GATT protocol. This page describes the overall design and how the layers fit together.
+OWLS is built in layers on top of BLE GATT. This page shows how they fit together.
 
 ## Protocol Stack
 
@@ -27,7 +27,7 @@ OWLS is structured as a layered BLE GATT protocol. This page describes the overa
 
 | Role | Description |
 |------|-------------|
-| **Node** | Any OWLS-capable device — GlowFlora, Hyphi Sprout, bare MCU |
+| **Node** | Any OWLS-capable device: GlowFlora, Hyphi Sprout, bare MCU |
 | **Controller** | A node that also coordinates group effects and scene sync |
 | **Bridge** | A node with Wi-Fi that bridges BLE mesh to the local network |
 
@@ -37,18 +37,18 @@ OWLS is MCU-agnostic. Any platform with BLE and enough RAM for the GATT table ca
 
 | Platform | Status | Notes |
 |----------|--------|-------|
-| SparkFun Artemis Nano (Apollo3) | ✅ In use | Hyphi Sprout V1.1 — ArduinoBLE, PDM mic, SPI DMA LEDs |
-| Seeed Xiao ESP32-C3 | ✅ In use | Hyphi Stem — WLED + OWLS |
-| Seeed Xiao ESP32-S3 | ✅ In use | Hyphi Planter V1.0 — WLED + OWLS |
+| SparkFun Artemis Nano (Apollo3) | ✅ In use | Hyphi Sprout V1.1: ArduinoBLE, PDM mic, SPI DMA LEDs |
+| Seeed Xiao ESP32-C3 | ✅ In use | Hyphi Stem: WLED + OWLS |
+| Seeed Xiao ESP32-S3 | ✅ In use | Hyphi Planter V1.0: WLED + OWLS |
 | Nordic nRF52x | Planned | Target for future wearable hardware |
 
-## Reference Implementation — Hyphi Sprout V1.1 {#reference-implementation-—-smart-sprout-v1-1}
+## Reference Implementation: Hyphi Sprout V1.1 {#reference-implementation-—-smart-sprout-v1-1}
 
 The Hyphi Sprout V1.1 (Artemis Nano) is the reference OWLS firmware implementation.
 
 **Key implementation details:**
 - **BLE stack:** ArduinoBLE
-- **LED driver:** WS2812FX via SPI DMA — 4-bit SPI expansion at 3.2 MHz to emulate 800 kHz WS2812B signal
+- **LED driver:** WS2812FX via SPI DMA, with 4-bit SPI expansion at 3.2 MHz to emulate 800 kHz WS2812B signal
 - **Audio:** PDM microphone → 4096-sample FFT (ARM CMSIS DSP) → rolling average energy → threshold trigger
 - **Battery:** 16-sample averaged ADC → resistor divider → sigmoid voltage-to-percent curve
 - **Time:** RTC synced via Current Time Service write from app
@@ -60,7 +60,7 @@ The Hyphi Sprout V1.1 (Artemis Nano) is the reference OWLS firmware implementati
 4. Environmental Sensing (`0x181A`)
 5. LED Control (`f82d2279-...`)
 
-Metadata service is added but **not advertised** — it is discovered after connect.
+Metadata service is added but **not advertised**. It is discovered after connect.
 
 ## Connection Flow
 
@@ -88,13 +88,13 @@ App                                    Device
 ## Key Design Decisions
 
 ### Metadata-First Discovery
-Devices expose capabilities as JSON strings rather than fixed schemas. The app reads the Index characteristic to know which sections exist before rendering any UI. This allows heterogeneous devices (different LED counts, mic types, power configs) to work with the same app without firmware-specific code paths.
+Devices expose capabilities as JSON strings rather than fixed schemas. The app reads the Index characteristic to know which sections exist before rendering any UI. So one app can work with very different lights, whatever their LED count, microphone or battery.
 
 ### Standard SIG Services
 Battery, Device Info, Current Time, and Environmental Sensing use standard BLE SIG UUIDs. This means any generic BLE tool (nRF Connect, LightBlue, etc.) can read them without OWLS-specific knowledge.
 
 ### No Pairing Required
-OWLS does not require BLE pairing or bonding. Connections are open — security is handled at the application layer if needed. This enables instant tap-to-connect via NFC/QR without PIN entry.
+OWLS does not require BLE pairing or bonding. Connections are open, and security is handled at the application layer if needed. This enables instant tap-to-connect via NFC/QR without PIN entry.
 
 ::: tip This page is a draft
 Mesh layer, group sync, and scene specifications are under active design.

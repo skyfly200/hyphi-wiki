@@ -4,6 +4,6 @@
 
 *(was GlowFlora Home)*
 
-![Hyphi Planter — Prototype V1](/images/glowflora/home-v1.png)
+![Hyphi Planter, prototype V1](/images/glowflora/home-v1.png)
 
 Full documentation coming soon.

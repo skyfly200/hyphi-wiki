@@ -2,23 +2,22 @@
 
 ## What Is Open Source
 
-Open source means publishing the source — code, schematics, specifications, designs — so anyone can read, learn from, modify, and build on it. Open source projects give you the right to use the work without asking permission, contribute improvements back to the community, and create your own products and tools on top of the existing foundation.
+Open source means we publish how a thing is made, like its code or its circuit drawings. Anyone can read it, learn from it, change it and build on it.
 
-Open source doesn't mean no rules. Licenses define what you can and can't do. Some licenses are permissive (MIT, Apache) — do nearly anything, just give credit. Others are copyleft (GPL, CC BY-SA) — you can use and modify freely, but derivatives must stay open under the same terms.
+A license says what you can do with it. Some, like MIT, let you do nearly anything as long as you give credit. Others, like GPL and CC BY-SA, ask you to share your changes under the same terms.
 
-Open hardware extends the same principles to physical designs: schematics, PCB layouts, BOMs, and 3D files published so anyone can study, build, and improve the hardware.
+Open hardware is the same idea for physical things. You get the drawings, the parts list and the 3D files, so you can build it or make it better.
 
 ---
 
 ## How Hyphi Is Open Source
 
-Hyphi is committed to open hardware and open software where it matters most —
-the protocol and the app that runs it.
+Hyphi's products are open. We publish the designs as each one ships, along with the OWLS spec and the Hub app.
 
 ### OWLS Protocol
 
-The **Open Wireless Lighting Standard** is fully open. The specification —
-services, UUIDs, characteristic formats, mesh topology — is published here and free to
+The **Open Wireless Lighting Standard** is fully open. The specification
+(services, UUIDs, characteristic formats, mesh topology) is published here and free to
 implement on any hardware.
 
 - Spec license: **CC BY-SA 4.0**
@@ -39,7 +38,7 @@ Reference libraries and firmware implementations of the OWLS protocol.
 
 - Source: [github.com/skyfly200/hyphi-hub](https://github.com/skyfly200/hyphi-hub)
 - License: **MIT**
-- Fork it, extend it, build your own controller
+- Copy it, change it or build your own controller
 
 ---
 

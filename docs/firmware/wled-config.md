@@ -57,7 +57,7 @@ Save these as WLED presets for quick access:
 
 ## Sync & Groups
 
-WLED supports **UDP sync** — multiple WLED devices on the same network can sync effects automatically:
+WLED supports **UDP sync**, so multiple WLED devices on the same network can sync effects automatically:
 
 1. **Config → Sync Interfaces → WLED Broadcast**
 2. Set a sync group number (e.g. `1`)
@@ -65,7 +65,7 @@ WLED supports **UDP sync** — multiple WLED devices on the same network can syn
 4. Enable **Receive** on follower devices
 
 ::: tip OWLS vs WLED sync
-WLED UDP sync works over Wi-Fi only. OWLS BLE sync works without Wi-Fi — useful in festival settings with no network. See [OWLS Firmware](./owls-fw).
+WLED UDP sync works over Wi-Fi only. OWLS BLE sync works without Wi-Fi, which helps at a festival with no network. See [OWLS Firmware](./owls-fw).
 :::
 
 ## Backup & Restore

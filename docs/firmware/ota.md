@@ -2,7 +2,7 @@
 
 <StatusBadge type="stable" />
 
-WLED supports over-the-air (OTA) firmware updates — no USB cable needed once the device is on your network.
+Once your light is on your Wi-Fi, you can update WLED without a cable. This is called an over-the-air (OTA) update.
 
 ## Via WLED UI
 
@@ -43,4 +43,4 @@ In Arduino IDE: **Sketch → Upload → Port → Network Ports → glowflora-hom
 
 ## Rollback
 
-WLED uses a two-partition scheme — if a new firmware fails to boot, it automatically rolls back to the previous version. You can also manually trigger rollback via the WLED UI if the device is reachable.
+WLED uses a two-partition scheme. If a new firmware fails to boot, it automatically rolls back to the previous version. You can also manually trigger rollback via the WLED UI if the device is reachable.
