@@ -14,7 +14,7 @@ How to build a Hyphi Stem, the glowing lily that clips onto your bag or costume.
 
 ## What You're Building
 
-An LED filament, wired to a coin cell holder, inside an origami lily. Estimated time: **30–60 min**.
+An LED filament, wired to a coin cell holder, inside a folded lily. You can fold the lily from a 3D printed sheet or from origami paper. Estimated time: **30–60 min**.
 
 ## Materials
 
@@ -24,7 +24,7 @@ An LED filament, wired to a coin cell holder, inside an origami lily. Estimated 
 | [Battery holder](https://www.aliexpress.us/item/3256808616248186.html) | CR2032 coin cell holder with switch |
 | CR2032 coin cell battery | — |
 | Alligator clip | For the clip mount |
-| 10cm origami paper | For the flower |
+| Flower sheet, 10cm | 3D printed in PLA, or a square of origami paper |
 | Twist tie or 24 AWG steel wire | To bundle the stem |
 | Heatshrink tubing | Various sizes, see the steps |
 | Hot glue sticks | — |
@@ -35,10 +35,11 @@ An LED filament, wired to a coin cell holder, inside an origami lily. Estimated 
 |------|-------|
 | Soldering iron | Temperature-controlled preferred |
 | Hot glue gun | — |
-| Scissors | For paper + heatshrink |
+| Scissors | For the flower + heatshrink |
 | Heat gun | Optional. A lighter works too, if you're careful |
 | 3D-printed soldering jig | Optional but highly recommended |
-| Origami fold press | Optional. It creases the fold pattern for you |
+| 3D printer | Only for the printed flower sheet |
+| Origami fold press | Optional, for paper. It creases the fold pattern for you |
 
 ### Soldering Jig
 
@@ -61,13 +62,46 @@ Print this before you start. It holds the filament and the stem still while you 
 
 You now have a **stem assembly**.
 
-## Step 2: Fold the Origami Lily
+## Step 2: Fold the Lily
 
-Fold an origami lily from the 10cm paper. Optionally use a fold press to pre-crease the pattern.
+Pick one sheet. Both make the same flower, and the rest of the build is the same.
+
+### Option A: 3D printed sheet
+
+The sheet is a thin square of PLA. The fold lines are printed in, so you don't crease it first.
+
+| Setting | Value |
+|---------|-------|
+| Size | 100 mm square, with a 10 mm hole in the center |
+| Filament | Plain PLA. Silk PLA doesn't fold well |
+| Layers | Three layers of 0.12 mm. The fold lines are one layer thick |
+| Nozzle | 0.4 mm, at 220 °C |
+| Bottom pattern | Octagram Spiral, so the printed lines cross the folds |
+| Supports and brim | None |
+
+<video controls muted loop playsinline preload="metadata" width="600" height="600" style="width: 100%; max-width: 420px; height: auto; border-radius: 8px;" poster="/images/glowflora/lily-fold-poster.jpg" src="/images/glowflora/lily-fold.mp4" aria-label="A flat sheet folds into a lily in four moves"></video>
+
+1. **Close it.** Push the center up from below, so the sheet closes like an umbrella into a bud.
+2. **Fold the sides in.** Fold the two side flaps on each of the four faces toward the middle of that face.
+3. **Open the petals.** Bend the four petals out.
+4. **Curl them.** Curl each petal out and down.
+
+::: info Still being tested
+We're still adjusting the folds that bend the most, so this sheet can change a little. The print file isn't on the wiki yet.
+:::
+
+### Option B: Origami paper
+
+Use a 10cm square of origami paper. A fold press can crease the pattern for you, but you don't need one.
 
 - [Origami Lily Folding Instructions](http://www.origami-instructions.com/origami-lily.html)
 
-Once folded, **cut ~5mm off the base** of the flower so the stem wires can slide up through it.
+### Open the Base
+
+The stem wires have to slide up through the bottom of the flower.
+
+- **Printed sheet:** cut about 3mm off the tip if the wires don't fit through the hole.
+- **Origami paper:** cut about 5mm off the tip.
 
 ## Step 3: Slide on the Junction Heatshrink
 
